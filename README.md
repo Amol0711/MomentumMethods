@@ -3,7 +3,7 @@
 **Sharp Step-Size Limits for Current-Iterate Lyapunov Certificates in Look-Ahead Momentum Methods**
 
 Zicong Xia, Jiahao Wu, Amol Yerudkar, Rachit Mehra, and Navdeep Singh  
-Corresponding author — Amol Yerudkar
+
 
 [Computational supplement (PDF)](SICON_Momentum_Computational_Supplement.pdf)
 
